@@ -156,6 +156,18 @@ docker compose down
 docker compose down -v
 ```
 
+## Evoluzione Futura: Eliminare le Dipendenze Cloud
+
+Attualmente il progetto dipende da **Zep Cloud** (memoria agenti) e da un **provider LLM esterno**. Entrambe le dipendenze possono essere eliminate in futuro:
+
+| Dipendenza | Alternativa Self-Hosted | Note |
+|------------|------------------------|------|
+| **Zep Cloud** | [MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) (Neo4j + Ollama) | Fork di MiroFish completamente offline, già testato |
+| **Zep Cloud** | [Mem0 Graph Memory](https://docs.mem0.ai/) | Drop-in replacement con documentazione ufficiale MiroFish |
+| **LLM esterno** | Ollama / vLLM / endpoint aziendale | MiroFish supporta qualsiasi endpoint compatibile OpenAI |
+
+**MiroFish-Offline** è la soluzione più completa: sostituisce Zep con Neo4j Community Edition e il provider LLM con Ollama, permettendo di eseguire l'intera simulazione senza connessione a servizi esterni.
+
 ## Note Importanti
 
 - **Licenza**: MiroFish usa licenza AGPL-3.0. Questo progetto è **solo per uso interno**. Non esporre come prodotto commerciale.
