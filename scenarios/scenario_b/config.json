@@ -1,0 +1,37 @@
+{
+  "scenario_id": "scenario_b",
+  "scenario_name": "Scuse Pubbliche + Rimborso Immediato",
+  "description": "AssicuraX rilascia entro 24 ore scuse pubbliche e annuncia il rimborso immediato della differenza di prezzo a tutti i clienti impattati. Il CEO appare in un video pubblico.",
+  "max_rounds": 40,
+  "language": "it",
+  "company_response_strategy": {
+    "type": "apology_and_refund",
+    "timing": "entro 24 ore dalla pubblicazione",
+    "actions": [
+      "Il CEO registra un video di scuse pubblicato su tutti i canali social e sul sito web",
+      "Comunicato stampa inviato a tutte le testate: 'Ci scusiamo. Abbiamo sbagliato.'",
+      "Annuncio del rimborso automatico della differenza di prezzo a tutti i clienti che hanno subito maggiorazioni negli ultimi 12 mesi",
+      "Stima pubblica: il rimborso complessivo ammonterà a circa €8,2 milioni",
+      "Nomina di un 'Garante della Trasparenza Tariffaria' indipendente",
+      "Pubblicazione del codice sorgente dell'algoritmo di pricing per audit indipendente",
+      "Linea telefonica dedicata per i clienti che vogliono verificare il proprio caso"
+    ],
+    "elena_marchetti_behavior": "Elena Marchetti gestisce la crisis con professionalità. Organizza una conferenza stampa entro 18 ore, prepara il CEO per il video di scuse, coordina la comunicazione su tutti i canali. È disponibile per interviste e risponde a ogni richiesta dei media. Adotta un tono umile ma determinato: 'Abbiamo commesso un errore e lo stiamo correggendo. I nostri clienti meritano trasparenza totale.'"
+  },
+  "simulation_parameters": {
+    "initial_sentiment": -0.3,
+    "media_amplification_factor": 1.0,
+    "regulatory_sensitivity": 0.7,
+    "customer_inertia": 0.6,
+    "competitor_aggressiveness": 0.5
+  },
+  "prediction_objectives": [
+    "Stimare il tasso di churn dei clienti AssicuraX nei 30 giorni successivi, considerando l'effetto delle scuse e del rimborso",
+    "Valutare se le scuse pubbliche riducono la probabilità di un procedimento IVASS formale",
+    "Analizzare se i competitor riescono comunque a capitalizzare nonostante la risposta rapida",
+    "Tracciare la traiettoria del danno reputazionale e identificare se e quando il sentiment si inverte",
+    "Valutare l'impatto finanziario del rimborso vs il costo della perdita di clienti"
+  ],
+  "seed_document": "../seed_document_base.md",
+  "seed_appendix": "STRATEGIA AZIENDALE PER QUESTO SCENARIO:\nAssicuraX ha deciso di adottare una strategia di massima trasparenza e rimborso immediato. Entro 24 ore dalla pubblicazione dell'indagine, il CEO registra un video di scuse sincere. La compagnia annuncia il rimborso automatico di tutte le maggiorazioni ingiustificate degli ultimi 12 mesi, per un totale stimato di €8,2 milioni. Viene nominato un Garante della Trasparenza indipendente e l'algoritmo di pricing viene aperto per audit esterni. La responsabile comunicazione Elena Marchetti coordina una risposta rapida e capillare su tutti i canali."
+}

@@ -1,0 +1,18 @@
+# Segreti – NON committare mai
+.env
+
+# Output delle simulazioni (possono essere grandi)
+output/raw/
+
+# Dipendenze e cache
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Upload dei documenti seed
+backend/uploads/
+
+# OS
+.DS_Store
+Thumbs.db

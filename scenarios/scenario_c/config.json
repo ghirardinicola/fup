@@ -1,0 +1,36 @@
+{
+  "scenario_id": "scenario_c",
+  "scenario_name": "Spiegazione Tecnica – Personalizzazione, Non Discriminazione",
+  "description": "AssicuraX risponde con una spiegazione tecnica dettagliata, sostenendo che la differenziazione dei prezzi è una forma legittima di personalizzazione dell'offerta e non una discriminazione.",
+  "max_rounds": 40,
+  "language": "it",
+  "company_response_strategy": {
+    "type": "technical_explanation",
+    "timing": "entro 48 ore dalla pubblicazione",
+    "actions": [
+      "Pubblicazione di un white paper tecnico: 'Come funziona il nostro sistema di pricing personalizzato'",
+      "Comunicato stampa che distingue tra 'discriminazione' e 'personalizzazione': 'I nostri algoritmi ottimizzano il prezzo in base al profilo di rischio reale del cliente'",
+      "Il CTO di AssicuraX rilascia un'intervista a Wired Italia spiegando il funzionamento dell'algoritmo",
+      "Citazione di precedenti legali favorevoli e pratiche simili nel settore e-commerce",
+      "Rifiuto del termine 'discriminazione': 'Anche le banche applicano tassi diversi in base al profilo creditizio'",
+      "Disponibilità a un confronto tecnico con IVASS"
+    ],
+    "elena_marchetti_behavior": "Elena Marchetti adotta un tono razionale e difensivo. Presenta AssicuraX come un'azienda innovativa che utilizza tecnologie avanzate nell'interesse dei clienti. Cerca di spostare la narrativa da 'truffa' a 'innovazione tecnologica nel pricing'. Organizza un webinar aperto per spiegare il sistema di pricing. Contesta le conclusioni dell'indagine originale: 'Il test non considera variabili importanti come la geolocalizzazione precisa e il comportamento di navigazione.'"
+  },
+  "simulation_parameters": {
+    "initial_sentiment": -0.3,
+    "media_amplification_factor": 1.0,
+    "regulatory_sensitivity": 0.7,
+    "customer_inertia": 0.6,
+    "competitor_aggressiveness": 0.5
+  },
+  "prediction_objectives": [
+    "Stimare se la spiegazione tecnica convince i clienti o peggiora la percezione",
+    "Valutare la reazione di IVASS a una difesa basata sulla 'personalizzazione legittima'",
+    "Analizzare se i media accettano la narrativa tecnica o la smontano",
+    "Tracciare il sentiment sui social media: la spiegazione calma gli animi o genera ulteriore indignazione?",
+    "Identificare se la strategia crea una divisione tra pubblico tecnico (più comprensivo) e pubblico generalista (più critico)"
+  ],
+  "seed_document": "../seed_document_base.md",
+  "seed_appendix": "STRATEGIA AZIENDALE PER QUESTO SCENARIO:\nAssicuraX ha deciso di difendere la propria pratica di pricing con una spiegazione tecnica dettagliata. La compagnia sostiene che la differenziazione dei prezzi è una forma legittima di personalizzazione dell'offerta, simile a pratiche comuni in altri settori (e-commerce, banche, compagnie aeree). Il CTO pubblica un white paper tecnico. La comunicazione è razionale e basata su dati, ma rifiuta categoricamente il termine 'discriminazione'. AssicuraX si dichiara disponibile a un confronto tecnico con IVASS per dimostrare la legittimità del proprio algoritmo."
+}

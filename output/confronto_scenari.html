@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confronto Scenari – Crisi Reputazionale AssicuraX</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f6fa;
+            color: #2c3e50;
+            line-height: 1.6;
+            padding: 2rem;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .header h1 {
+            font-size: 1.8rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        .header p {
+            color: #7f8c8d;
+            font-size: 1rem;
+        }
+        .context-box {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid #3498db;
+        }
+        .context-box h2 {
+            font-size: 1.2rem;
+            margin-bottom: 0.8rem;
+            color: #3498db;
+        }
+        .context-box p {
+            font-size: 0.95rem;
+            color: #555;
+        }
+        .scenarios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        .scenario-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            transition: transform 0.2s;
+        }
+        .scenario-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+        .scenario-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .strategy-desc {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        .metrics-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .metrics-table tr {
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .metrics-table tr:last-child {
+            border-bottom: none;
+        }
+        .metric-label {
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            padding: 0.6rem 0;
+            width: 45%;
+        }
+        .metric-value {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #2c3e50;
+            padding: 0.6rem 0;
+        }
+        .comparison-table {
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+        .comparison-table th {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem;
+            font-size: 0.9rem;
+            text-align: left;
+        }
+        .comparison-table td {
+            padding: 0.8rem 1rem;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .comparison-table tr:hover {
+            background: #f8f9fa;
+        }
+        .legend {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .legend h2 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+        .legend ul {
+            list-style: none;
+            padding: 0;
+        }
+        .legend li {
+            padding: 0.4rem 0;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        .legend li::before {
+            content: "\2022";
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 2rem;
+            color: #7f8c8d;
+            font-size: 0.85rem;
+        }
+        @media (max-width: 768px) {
+            body { padding: 1rem; }
+            .scenarios-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>Confronto Scenari di Risposta alla Crisi</h1>
+    <p>Caso AssicuraX – Discriminazione Tariffaria RC Auto</p>
+    <p style="font-size: 0.85rem; margin-top: 0.5rem; color: #95a5a6;">
+        Simulazione multi-agente con MiroFish | Max 40 round per scenario
+    </p>
+</div>
+
+<div class="context-box">
+    <h2>Contesto della Crisi</h2>
+    <p>
+        Un tech blogger ha pubblicato un'analisi che documenta come AssicuraX applichi premi RC Auto
+        maggiorati (fino al +20,6%) agli utenti che richiedono pi&ugrave; preventivi e a chi utilizza
+        dispositivi iOS rispetto ad Android. La notizia &egrave; diventata virale su Twitter/X con
+        l'hashtag #AssicuraXtruffa. Questa simulazione confronta 4 possibili strategie di risposta
+        dell'azienda per identificare l'approccio pi&ugrave; efficace nella gestione della crisi.
+    </p>
+</div>
+
+<div class="scenarios-grid">
+    
+        <div class="scenario-card" style="border-top: 4px solid #e74c3c">
+            <h3 style="color: #e74c3c">Silenzio – Nessuna comunicazione ufficiale</h3>
+            <p class="strategy-desc">AssicuraX sceglie di non rilasciare alcuna comunicazione ufficiale, sperando che la crisi si esaurisca da sola. La portavoce Elena Marchetti non risponde alle richieste dei giornalisti e non pubblica comunicati.</p>
+            <table class="metrics-table">
+                <tr>
+                    <td class="metric-label">Churn clienti (30gg)</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Indagine IVASS</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Comportamento competitor</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Traiettoria reputazione</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="scenario-card" style="border-top: 4px solid #27ae60">
+            <h3 style="color: #27ae60">Scuse Pubbliche + Rimborso Immediato</h3>
+            <p class="strategy-desc">AssicuraX rilascia entro 24 ore scuse pubbliche e annuncia il rimborso immediato della differenza di prezzo a tutti i clienti impattati. Il CEO appare in un video pubblico.</p>
+            <table class="metrics-table">
+                <tr>
+                    <td class="metric-label">Churn clienti (30gg)</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Indagine IVASS</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Comportamento competitor</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Traiettoria reputazione</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="scenario-card" style="border-top: 4px solid #f39c12">
+            <h3 style="color: #f39c12">Spiegazione Tecnica – Personalizzazione, Non Discriminazione</h3>
+            <p class="strategy-desc">AssicuraX risponde con una spiegazione tecnica dettagliata, sostenendo che la differenziazione dei prezzi è una forma legittima di personalizzazione dell'offerta e non una discriminazione.</p>
+            <table class="metrics-table">
+                <tr>
+                    <td class="metric-label">Churn clienti (30gg)</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Indagine IVASS</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Comportamento competitor</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Traiettoria reputazione</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="scenario-card" style="border-top: 4px solid #8e44ad">
+            <h3 style="color: #8e44ad">Pressione Legale – Intimidazione dei Critici</h3>
+            <p class="strategy-desc">AssicuraX reagisce con minacce legali contro il blogger che ha pubblicato l'indagine e contro chi diffonde la notizia, invocando diffamazione e violazione di segreti commerciali.</p>
+            <table class="metrics-table">
+                <tr>
+                    <td class="metric-label">Churn clienti (30gg)</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Indagine IVASS</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Comportamento competitor</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+                <tr>
+                    <td class="metric-label">Traiettoria reputazione</td>
+                    <td class="metric-value">Da compilare dopo la simulazione</td>
+                </tr>
+            </table>
+        </div>
+
+</div>
+
+<h2 style="margin-bottom: 1rem; font-size: 1.3rem;">Tabella Comparativa Sintetica</h2>
+<table class="comparison-table">
+    <thead>
+        <tr>
+            <th>Metrica</th>
+            <th style="color: #e74c3c;">A – Silenzio</th>
+            <th style="color: #27ae60;">B – Scuse</th>
+            <th style="color: #f39c12;">C – Tecnica</th>
+            <th style="color: #8e44ad;">D – Legale</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Churn stimato (30gg)</strong></td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+        </tr>
+        <tr>
+            <td><strong>Indagine IVASS</strong></td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+        </tr>
+        <tr>
+            <td><strong>Aggressivit&agrave; competitor</strong></td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+        </tr>
+        <tr>
+            <td><strong>Traiettoria reputazione</strong></td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+            <td>Da compilare dopo la simulazione</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="legend">
+    <h2>Come leggere questo report</h2>
+    <ul>
+        <li><strong>Churn clienti</strong>: percentuale stimata di clienti che lasceranno AssicuraX entro 30 giorni</li>
+        <li><strong>Indagine IVASS</strong>: probabilit&agrave; che il regolatore avvii un procedimento formale</li>
+        <li><strong>Comportamento competitor</strong>: quanto aggressivamente i concorrenti capitalizzano la crisi</li>
+        <li><strong>Traiettoria reputazione</strong>: come evolve il danno reputazionale nel tempo (miglioramento / stabile / peggioramento)</li>
+    </ul>
+    <p style="margin-top: 1rem; font-size: 0.85rem; color: #95a5a6;">
+        I dati sono generati da una simulazione multi-agente e rappresentano una stima basata su modelli AI.
+        Non devono essere considerati previsioni definitive ma strumenti di supporto decisionale.
+    </p>
+</div>
+
+<div class="footer">
+    <p>Generato da MiroFish Insurance Crisis Simulation | Uso interno – Licenza AGPL-3.0</p>
+</div>
+
+</body>
+</html>

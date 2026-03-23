@@ -1,0 +1,36 @@
+{
+  "scenario_id": "scenario_d",
+  "scenario_name": "Pressione Legale – Intimidazione dei Critici",
+  "description": "AssicuraX reagisce con minacce legali contro il blogger che ha pubblicato l'indagine e contro chi diffonde la notizia, invocando diffamazione e violazione di segreti commerciali.",
+  "max_rounds": 40,
+  "language": "it",
+  "company_response_strategy": {
+    "type": "legal_pressure",
+    "timing": "entro 24-48 ore dalla pubblicazione",
+    "actions": [
+      "Invio di una diffida legale a Marco Bianchi (il blogger) per diffamazione e richiesta di rimozione immediata del contenuto",
+      "Minaccia di azione legale per violazione di segreti commerciali contro chi ha replicato i test",
+      "Comunicato stampa: 'Tuteleremo la nostra reputazione e i nostri segreti industriali in tutte le sedi competenti'",
+      "Segnalazione al Garante della Privacy per presunta raccolta illecita di dati da parte del blogger",
+      "Richiesta di rimozione del thread su Reddit per violazione della policy sulle informazioni commerciali riservate",
+      "Contatto con le testate giornalistiche per richiedere rettifiche, minacciando azioni per danni"
+    ],
+    "elena_marchetti_behavior": "Elena Marchetti esegue la strategia legale con disagio professionale. In privato ritiene che sia un errore catastrofico, ma il CEO e l'ufficio legale hanno preso il comando. Comunica in modo freddo e formale. Invia le diffide ai giornalisti. Si concentra sul proteggere la narrativa 'segreti commerciali violati' piuttosto che rispondere nel merito. Dopo la prevedibile reazione negativa, tenta di ammorbidire i toni, ma ormai il danno è fatto."
+  },
+  "simulation_parameters": {
+    "initial_sentiment": -0.3,
+    "media_amplification_factor": 1.0,
+    "regulatory_sensitivity": 0.7,
+    "customer_inertia": 0.6,
+    "competitor_aggressiveness": 0.5
+  },
+  "prediction_objectives": [
+    "Stimare l'effetto Streisand: quanto la pressione legale amplifica la diffusione della notizia",
+    "Valutare se le minacce legali accelerano l'intervento di IVASS",
+    "Analizzare la reazione dei media e delle associazioni consumatori alle diffide",
+    "Stimare il churn dei clienti quando l'azienda appare aggressiva verso chi la critica",
+    "Tracciare il punto in cui la strategia legale diventa insostenibile e l'azienda deve cambiare approccio"
+  ],
+  "seed_document": "../seed_document_base.md",
+  "seed_appendix": "STRATEGIA AZIENDALE PER QUESTO SCENARIO:\nAssicuraX ha deciso di reagire con pressione legale contro chi diffonde la notizia. Entro 48 ore, il blogger Marco Bianchi riceve una diffida per diffamazione con richiesta di rimozione immediata e risarcimento danni di €500.000. Le testate giornalistiche ricevono richieste di rettifica con minaccia di azioni legali. La compagnia presenta una denuncia al Garante della Privacy sostenendo che il blogger ha raccolto dati in modo illecito. La strategia è guidata dall'ufficio legale del CEO, contro il parere della responsabile comunicazione Elena Marchetti."
+}

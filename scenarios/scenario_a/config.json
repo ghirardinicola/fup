@@ -1,0 +1,35 @@
+{
+  "scenario_id": "scenario_a",
+  "scenario_name": "Silenzio – Nessuna comunicazione ufficiale",
+  "description": "AssicuraX sceglie di non rilasciare alcuna comunicazione ufficiale, sperando che la crisi si esaurisca da sola. La portavoce Elena Marchetti non risponde alle richieste dei giornalisti e non pubblica comunicati.",
+  "max_rounds": 40,
+  "language": "it",
+  "company_response_strategy": {
+    "type": "silence",
+    "timing": "none",
+    "actions": [
+      "Non rilasciare comunicati stampa",
+      "Non rispondere alle richieste dei giornalisti",
+      "Istruire il servizio clienti a rispondere con frasi generiche: 'Siamo a conoscenza della situazione e stiamo verificando'",
+      "Non interagire sui social media",
+      "Non contattare IVASS proattivamente"
+    ],
+    "elena_marchetti_behavior": "Elena Marchetti segue la direttiva del CEO di non comunicare. Internamente è frustrata perché ritiene che il silenzio sia controproducente. Filtra le chiamate dei giornalisti e risponde solo con 'No comment al momento'. Dopo 7 giorni di crescente pressione, suggerisce al management di cambiare strategia, ma viene ignorata."
+  },
+  "simulation_parameters": {
+    "initial_sentiment": -0.3,
+    "media_amplification_factor": 1.0,
+    "regulatory_sensitivity": 0.7,
+    "customer_inertia": 0.6,
+    "competitor_aggressiveness": 0.5
+  },
+  "prediction_objectives": [
+    "Stimare il tasso di churn dei clienti AssicuraX nei 30 giorni successivi alla pubblicazione",
+    "Valutare se IVASS avvierà un procedimento formale e con quali tempistiche",
+    "Analizzare il comportamento dei competitor e la loro capacità di acquisire clienti",
+    "Tracciare la traiettoria del danno reputazionale nel tempo",
+    "Identificare il punto di non ritorno nella crisi, se esiste"
+  ],
+  "seed_document": "../seed_document_base.md",
+  "seed_appendix": "STRATEGIA AZIENDALE PER QUESTO SCENARIO:\nAssicuraX ha deciso di adottare una strategia di silenzio totale. Non verrà rilasciata alcuna comunicazione ufficiale. Il servizio clienti è istruito a rispondere con frasi generiche. La dirigenza ritiene che rispondere pubblicamente amplifichi la notizia e che il ciclo mediatico si esaurirà naturalmente in 5-7 giorni. Questa decisione è stata presa dal CEO contro il parere della responsabile comunicazione."
+}
