@@ -1,5 +1,7 @@
 # Documento Seed – Caso AssicuraX: Discriminazione Tariffaria RC Auto
 
+> **ISTRUZIONE PER LA SIMULAZIONE**: Questo documento descrive il contesto di una crisi reputazionale nel mercato assicurativo italiano. Tutti i profili degli agenti, le loro interazioni, i post sui social media e il report finale devono essere generati in **lingua italiana**. Gli agenti devono comportarsi in modo coerente con il contesto culturale e normativo italiano.
+
 ## Il Fatto Scatenante
 
 Il 15 marzo 2026, Marco Bianchi – tech blogger con 45.000 follower su Twitter/X e autore del blog "TechConsumatore.it" – pubblica un'analisi comparativa dettagliata con il titolo: **"AssicuraX ti fa pagare di più se chiedi troppi preventivi: ecco le prove"**.
